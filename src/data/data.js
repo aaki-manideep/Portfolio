@@ -111,6 +111,7 @@ export const EXPERIENCES = [
     role: "Software Engineer",
     projects:[
       {
+        period: "SEP 2025 — Present",
         project: "Microsoft Community",
         client: "Client: Microsoft, USA",
         bullets: [
@@ -128,6 +129,7 @@ export const EXPERIENCES = [
         stack: ["React.js", "AngularJS", "Node.js", "GraphQL", "FreeMarker", "JavaScript", "jQuery", "Azure DevOps", "Git","Bruno"],
       },
       {
+        period: "SEP 2025 — Present",
         project: "Language Connector / SmartConX",
         client: "Multi-client",
         bullets: [
