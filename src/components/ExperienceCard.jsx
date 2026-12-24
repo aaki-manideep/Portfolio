@@ -1,8 +1,8 @@
 import React from "react";
 import "../Portfolio.css";
-import SectionTag from "../shared/sectiontag";
+// import SectionTag from "../shared/sectiontag";
 import { useState, useRef } from "react";
-import { EXPERIENCES } from "../data/data";
+// import { EXPERIENCES } from "../data/data";
 
 export default function ExperienceCard({ exp, cardIndex }) {
   const [open, setOpen] = useState(false);
