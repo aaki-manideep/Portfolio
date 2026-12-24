@@ -83,6 +83,7 @@ export default function ExperienceCard({ exp, cardIndex }) {
               <div className="exp-card-project">
                   {m.project}
                   <span className="exp-card-client"> · {m.client}</span>
+                  <span className="exp-card-period">{m.period}</span>
               </div>
               <ul className="exp-bullets">
                 {m.bullets.map((b, i) => (
