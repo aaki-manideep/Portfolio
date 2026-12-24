@@ -177,9 +177,9 @@ export const EXPERIENCES = [
     stack: ["React.js", "Node.js", "GraphQL", "JavaScript", "Microsoft Translator", "Google Translate", "Smartling", "FreeMarker", "Git","JIRA", "Postman"],
   },
   {
-    period:"OCT 2020 - MAR 2021",
+    period:"OCT 2020 - APR 2021",
     startTime:"2020-10-01",
-    endTime:"2021-03-31",
+    endTime:"2021-04-01",
     company:"iTalent Digital | Hyderabad, India",
     role: "Trainee Software Engineer",
     project:"Learning in the traning period",
