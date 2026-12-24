@@ -12,11 +12,7 @@ export default function ExperienceCard({ exp, cardIndex }) {
 
   function getDuration(startDate, endDate) {
     const start = new Date(startDate);
-    if(endDate != ''){
-      const now = new Date(endDate);
-    }else{
-      const now = new Date();
-    }
+    const now = endDate ? new Date(endDate) : new Date();
     
     const totalMonths =
       (now.getFullYear() - start.getFullYear()) * 12 +
