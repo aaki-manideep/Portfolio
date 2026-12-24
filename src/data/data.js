@@ -104,7 +104,7 @@ export const HIGHLIGHTS = [
 
 export const EXPERIENCES = [
   {
-    period: "SEP 1, 2025 — Present",
+    period: "SEP 2025 — Present",
     startTime:"2025-09-01",
     endTime:"",
     company: "itD Tech | Hyderabad, India",
@@ -126,7 +126,7 @@ export const EXPERIENCES = [
     stack: ["React.js", "AngularJS", "Node.js", "GraphQL", "FreeMarker", "JavaScript", "jQuery", "Azure DevOps", "Git","Bruno"],
   },
   {
-    period: "SEP 1, 2025 — Present",
+    period: "SEP 2025 — Present",
     startTime:"2025-09-01",
     endTime:"",
     company: "itD Tech | Hyderabad, India",
@@ -143,7 +143,7 @@ export const EXPERIENCES = [
     stack: ["React.js", "Node.js", "GraphQL", "JavaScript", "Microsoft Translator", "Google Translate", "Smartling", "FreeMarker", "Git","JIRA", "Postman"],
   },
   {
-    period: "APR 1, 2021 — AUG 31, 2025",
+    period: "APR 2021 — AUG 2025",
     startTime:"2021-04-01",
     endTime:"2025-08-31",
     company: "iTalent Digial | Hyderabad, India",
@@ -159,7 +159,7 @@ export const EXPERIENCES = [
     stack: ["React.js", "AngularJS", "Node.js", "GraphQL", "FreeMarker", "JavaScript", "jQuery", "Azure DevOps", "Git","ADO"],
   },
   {
-    period: "APR 1, 2021 — AUG 31, 2025",
+    period: "APR 2021 — AUG 2025",
     startTime:"2021-04-01",
     endTime:"2025-08-31",
     company: "iTalent Digital | Hyderabad, India",
@@ -177,11 +177,12 @@ export const EXPERIENCES = [
     stack: ["React.js", "Node.js", "GraphQL", "JavaScript", "Microsoft Translator", "Google Translate", "Smartling", "FreeMarker", "Git","JIRA", "Postman"],
   },
   {
-    period:"OCT 1, 2020 - MAR 31, 2021",
+    period:"OCT 2020 - MAR 2021",
     startTime:"2020-10-01",
     endTime:"2021-03-31",
     company:"iTalent Digital | Hyderabad, India",
     role: "Trainee Software Engineer",
+    project:"Learning in the traning period",
     bullets:[
       "Successfully completed FreeMarker (FTL) training, completed the assigned hands-on tasks within the stipulated timelines, and provided regular progress updates.",
       "Studied the Khoros Community documentation and applied the knowledge to implement assigned tasks, exceeding expectations in task delivery.",
