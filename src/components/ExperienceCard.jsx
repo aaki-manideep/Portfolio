@@ -35,24 +35,27 @@ export default function ExperienceCard({ exp, cardIndex }) {
 
         <div className="exp-card-meta">
           <span className="exp-card-period">{exp.period}<br />{getDuration(exp.startTime,exp.endTime)}</span>
-          <span className="exp-card-company">{exp.company}</span>
+          {/* <span className="exp-card-company">{exp.company}</span> */}
         </div>
 
         <div className="exp-card-summary">
-          <div className="exp-card-role">{exp.role}</div>
-          <div className="exp-card-project">
+          <div className="exp-card-role">
+            <span className="exp-card-company">{exp.company} | </span>
+            {exp.role}
+          </div>
+          {/* <div className="exp-card-project">
               {exp.project}
               <span className="exp-card-client"> · {exp.client}</span>
-          </div>
+          </div> */}
           {/* preview: first 3 stack tags */}
-          <div className="exp-card-stack-preview">
-              {exp.stack.slice(0, 3).map((s, si) => (
-                <span key={`preview-${cardIndex}-${si}`} className="exp-stack-tag">{s}</span>
+          {/* <div className="exp-card-stack-preview">
+            {exp.stack.slice(0, 3).map((s, si) => (
+              <span key={`preview-${cardIndex}-${si}`} className="exp-stack-tag">{s}</span>
             ))}
             {exp.stack.length > 3 && (
               <span className="exp-stack-more">+{exp.stack.length - 3} more</span>
             )}
-          </div>
+          </div> */}
         </div>
 
           <span className="exp-card-chevron">
@@ -76,17 +79,22 @@ export default function ExperienceCard({ exp, cardIndex }) {
         >
         <div className="exp-card-divider" />
         <ul className="exp-bullets">
-          {exp.bullets.map((b, i) => (
-              <li key={`bullet-${cardIndex}-${i}`}>{b}</li>
+          {exp.projects.map((m, j) =>(
+            <div className="exp.project" key={`project-${cardIndex}-${j}`}>
+              <ul className="exp-bullets">
+                {m.bullets.map((b, i) => (
+                    <li key={`bullet-${cardIndex}-${j}-${i}`}>{b}</li>
+                ))}
+              </ul>
+              <div className="exp-stack exp-stack--full">
+                {m.stack.map((s, si) => (
+                  <span key={`stack-${cardIndex}-${j}-${si}`}>{s}</span>
+                ))}
+              </div>
+            </div>
           ))}
         </ul>
-        <div className="exp-stack exp-stack--full">
-            {exp.stack.map((s, si) => (
-              <span key={`stack-${cardIndex}-${si}`}>{s}</span>
-            ))}
         </div>
-        </div>
-
       </div>
     </div>
   );
