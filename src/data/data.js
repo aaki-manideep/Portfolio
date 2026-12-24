@@ -178,8 +178,8 @@ export const EXPERIENCES = [
       },
       {
         period:"OCT 2020 - APR 2021",
-        role: "Trainee Software Engineer",
-        project:"Learning in the traning period",
+        // role: "Trainee Software Engineer",
+        project:"Trainee Software Engineer",
         bullets:[
           "Successfully completed FreeMarker (FTL) training, completed the assigned hands-on tasks within the stipulated timelines, and provided regular progress updates.",
           "Studied the Khoros Community documentation and applied the knowledge to implement assigned tasks, exceeding expectations in task delivery.",
