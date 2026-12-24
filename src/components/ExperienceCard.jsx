@@ -40,8 +40,7 @@ export default function ExperienceCard({ exp, cardIndex }) {
 
         <div className="exp-card-summary">
           <div className="exp-card-role">
-            <span className="exp-card-company">{exp.company} | </span>
-            {exp.role}
+            <span className="exp-card-company">{exp.company}</span> | {exp.role}
           </div>
           {/* <div className="exp-card-project">
               {exp.project}
@@ -81,6 +80,11 @@ export default function ExperienceCard({ exp, cardIndex }) {
         <ul className="exp-bullets">
           {exp.projects.map((m, j) =>(
             <div className="exp.project" key={`project-${cardIndex}-${j}`}>
+              <div className="exp-card-project">
+                  {m.project}
+                  <span className="exp-card-client"> · {m.client}</span>
+                  <span className="exp-card-period">{m.period}</span>
+              </div>
               <ul className="exp-bullets">
                 {m.bullets.map((b, i) => (
                     <li key={`bullet-${cardIndex}-${j}-${i}`}>{b}</li>

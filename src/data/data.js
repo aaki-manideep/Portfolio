@@ -142,8 +142,8 @@ export const EXPERIENCES = [
     ]
   },
   {
-    period: "APR 2021 — AUG 2025",
-    startTime:"2021-04-01",
+    period: "OCT 2020 — AUG 2025",
+    startTime:"2020-10-01",
     endTime:"2025-08-31",
     company: "iTalent Digial | Hyderabad, India",
     role: "Software Engineer",
