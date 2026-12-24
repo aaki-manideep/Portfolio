@@ -10,10 +10,14 @@ export default function ExperienceCard({ exp, cardIndex }) {
 
   const toggle = () => setOpen((o) => !o);
 
-  function getDuration(startDate) {
+  function getDuration(startDate, endDate) {
     const start = new Date(startDate);
-    const now = new Date();
-
+    if(endDate != ''){
+      const now = new Date(endDate);
+    }else{
+      const now = new Date();
+    }
+    
     const totalMonths =
       (now.getFullYear() - start.getFullYear()) * 12 +
       (now.getMonth() - start.getMonth());
@@ -34,7 +38,7 @@ export default function ExperienceCard({ exp, cardIndex }) {
         <button className="exp-card-header" onClick={toggle} aria-expanded={open}>
 
         <div className="exp-card-meta">
-          <span className="exp-card-period">{exp.period}<br />{getDuration(exp.time)}</span>
+          <span className="exp-card-period">{exp.period}<br />{getDuration(exp.startTime,exp.endTime)}</span>
           <span className="exp-card-company">{exp.company}</span>
         </div>
 

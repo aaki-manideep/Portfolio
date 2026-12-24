@@ -104,9 +104,10 @@ export const HIGHLIGHTS = [
 
 export const EXPERIENCES = [
   {
-    period: "Feb 2021 — Present",
-    time:"2021-02-01",
-    company: "ITD Tech",
+    period: "SEP 1, 2025 — Present",
+    startTime:"2025-09-01",
+    endTime:"",
+    company: "itD Tech | Hyderabad, India",
     role: "Software Engineer",
     project: "Microsoft Community",
     client: "Client: Microsoft, USA",
@@ -122,12 +123,13 @@ export const EXPERIENCES = [
       "To support the co-workers and the team, I have also created documentation for the new features and components developed, and conducted knowledge-sharing sessions to onboard team members to the new architecture and best practices.",
       "Collaborated with clients and cross-functional teams to diagnose legacy system bottlenecks; designed and deployed intelligent caching and batching strategies within Microsoft Community clients to optimize performance.",
     ],
-    stack: ["React.js", "AngularJS", "Node.js", "GraphQL", "FreeMarker", "JavaScript", "jQuery", "Azure DevOps", "Git"],
+    stack: ["React.js", "AngularJS", "Node.js", "GraphQL", "FreeMarker", "JavaScript", "jQuery", "Azure DevOps", "Git","Bruno"],
   },
   {
-    period: "Jan 2021 — Present",
-    time:"2021-01-01",
-    company: "ITD Tech",
+    period: "SEP 1, 2025 — Present",
+    startTime:"2025-09-01",
+    endTime:"",
+    company: "itD Tech | Hyderabad, India",
     role: "Software Engineer",
     project: "Language Connector / SmartConX",
     client: "Multi-client",
@@ -140,4 +142,51 @@ export const EXPERIENCES = [
     ],
     stack: ["React.js", "Node.js", "GraphQL", "JavaScript", "Microsoft Translator", "Google Translate", "Smartling", "FreeMarker", "Git","JIRA", "Postman"],
   },
+  {
+    period: "APR 1, 2021 — AUG 31, 2025",
+    startTime:"2021-04-01",
+    endTime:"2025-08-31",
+    company: "iTalent Digial | Hyderabad, India",
+    role: "Software Engineer",
+    project: "Microsoft Community",
+    client: "Client: Microsoft, USA",
+    bullets: [
+      "Developed and customized community features using Khoros Classic, FreeMarker (FTL), JavaScript, HTML, and CSS.", 
+      "Developed reusable FreeMarker components and macros to support dynamic content rendering and community-specific business requirements.",
+      "Integrated Khoros REST APIs and external services to retrieve, process, and display community data.",
+      "Implemented multilingual and regional content workflows to support users across diverse languages and geographical locations, and delivered Microsoft’s key features, User Groups and Events, across all community platforms." ,
+    ],
+    stack: ["React.js", "AngularJS", "Node.js", "GraphQL", "FreeMarker", "JavaScript", "jQuery", "Azure DevOps", "Git","ADO"],
+  },
+  {
+    period: "APR 1, 2021 — AUG 31, 2025",
+    startTime:"2021-04-01",
+    endTime:"2025-08-31",
+    company: "iTalent Digital | Hyderabad, India",
+    role: "Software Engineer",
+    project: "Language Connector / SmartConX",
+    client: "Multi-client",
+    bullets: [
+      "Contributed to the development, enhancement, and maintenance of the SmartConX Language Connector on the Khoros Classic platform, enabling multilingual content management for enterprise clients.", 
+      "Identified and resolved long-standing connector defects that had remained unresolved for nearly two years, improving translation reliability and overall system stability.", 
+      "Optimized the connector’s API architecture by restructuring content payloads and eliminating redundant API calls, improving performance and reducing unnecessary server-side processing.",
+      "Implemented FreeMarker (FTL), JavaScript, and Khoros REST API integrations to manage multilingual content, translation metadata, and community-specific business requirements.",
+      "Enhanced translation queue management, content mapping, and translation status tracking to improve workflow accuracy and consistency.", 
+      "Investigated and resolved production issues, including translation failures, content synchronization errors, and API-related performance bottlenecks.",
+    ],
+    stack: ["React.js", "Node.js", "GraphQL", "JavaScript", "Microsoft Translator", "Google Translate", "Smartling", "FreeMarker", "Git","JIRA", "Postman"],
+  },
+  {
+    period:"OCT 1, 2020 - MAR 31, 2021",
+    startTime:"2020-10-01",
+    endTime:"2021-03-31",
+    company:"iTalent Digital | Hyderabad, India",
+    role: "Trainee Software Engineer",
+    bullets:[
+      "Successfully completed FreeMarker (FTL) training, completed the assigned hands-on tasks within the stipulated timelines, and provided regular progress updates.",
+      "Studied the Khoros Community documentation and applied the knowledge to implement assigned tasks, exceeding expectations in task delivery.",
+      "Conducted knowledge transfer (KT) sessions on the Language Connector and assigned hands-on tasks to help team members understand its functionality and workflows.",
+    ],
+    stack:["Freemarker","Javascript","HTML","API","CSS","jQuery"]
+  }
 ];
