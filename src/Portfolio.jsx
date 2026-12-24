@@ -121,7 +121,7 @@ export default function Portfolio() {
       <BackToTop />
 
       <footer className="footer">
-        <span>${new Date().getFullYear()} Manideep Aaki</span>
+        <span>{new Date().getFullYear()} Manideep Aaki</span>
         <span>Software Engineer · Hyderabad, India</span>
       </footer>
     </>
